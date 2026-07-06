@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+insurance.db
+.vscode/
+.idea/
+logs/
+uploads/
